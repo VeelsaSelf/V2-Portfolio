@@ -49,8 +49,8 @@ export const AboutSection = () => {
   // Programmatic download function
   const handleDownload = () => {
     const link = document.createElement('a');
-    link.href = '/Bima-resume.pdf'; // Must be in public folder
-    link.download = 'Bima-resume.pdf';
+    link.href = '/#'; // Must be in public folder
+    link.download = '#';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

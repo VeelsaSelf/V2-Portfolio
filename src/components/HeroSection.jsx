@@ -55,7 +55,7 @@ export const HeroSection = () => {
 
   const handleViewResume = () => {
     // Open resume in new tab
-    window.open('/Bima-resume.pdf', '_blank', 'noopener,noreferrer');
+    window.open('/#', '_blank', 'noopener,noreferrer');
   };
 
   return (
